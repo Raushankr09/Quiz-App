@@ -1,0 +1,26 @@
+[{
+        "question": "What is the capital of France?",
+        "options": ["Berlin", "Madrid", "Paris", "Rome"],
+        "correct": "Paris"
+    },
+    {
+        "question": "Which planet is known as the Red Planet?",
+        "options": ["Earth", "Mars", "Jupiter", "Venus"],
+        "correct": "Mars"
+    },
+    {
+        "question": "Who developed the theory of relativity?",
+        "options": ["Newton", "Einstein", "Tesla", "Edison"],
+        "correct": "Einstein"
+    },
+    {
+        "question": "What is 2 + 2?",
+        "options": ["3", "4", "5", "6"],
+        "correct": "4"
+    },
+    {
+        "question": "Which language is used for web apps?",
+        "options": ["Python", "C++", "JavaScript", "Java"],
+        "correct": "JavaScript"
+    }
+]

@@ -1,0 +1,45 @@
+.result-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    /* background: white; */
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.answers-list {
+    margin-top: 20px;
+}
+
+.answer-card {
+    /* background: #f7f7f7; */
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+}
+
+.correct {
+    color: green;
+    font-weight: bold;
+}
+
+.wrong {
+    color: red;
+    font-weight: bold;
+}
+
+.restart-btn {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background: blue;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.restart-btn:hover {
+    background: darkblue;
+}
